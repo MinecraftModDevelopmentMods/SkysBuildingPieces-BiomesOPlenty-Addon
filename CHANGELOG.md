@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.7.112021
+
+- Add steps and corners that match BoP white sandstone.
+
 ## 0.2.6.112021
 
 - Fix startup crashes caused by mistaking another mod's data files for saved basket inventories.

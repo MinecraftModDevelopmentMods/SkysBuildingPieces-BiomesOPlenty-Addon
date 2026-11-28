@@ -24,7 +24,7 @@ public final class BopChecks {
         RetiredItemChecks.run(world);
         RetiredDecorationChecks.run(world);
         retiredFullRocks();
-        require(Catalogue.INSTANCE.modules.get("biomesoplenty").palettes.size() == 66, "BOP ID budget");
+        require(Catalogue.INSTANCE.modules.get("biomesoplenty").palettes.size() == 68, "BOP ID budget");
 
         String[] oldRocks = { "crag_rock", "limestone", "limestone_polished", "shale", "shale_polished", "siltstone",
                 "siltstone_polished" };
@@ -48,7 +48,7 @@ public final class BopChecks {
         }
 
         int pathPalettes = Catalogue.INSTANCE.materials.containsKey("minecraft:grass_path") ? 2 : 0;
-        require(Catalogue.INSTANCE.modules.get("vanilla").palettes.size() == 235 + pathPalettes, "core palette budget");
+        require(Catalogue.INSTANCE.modules.get("vanilla").palettes.size() == 241 + pathPalettes, "core palette budget");
 
         int registryCount = 0;
         int highest = 0;

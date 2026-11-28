@@ -6696,6 +6696,102 @@
     ]
   },
   {
+    "recipe": "skysbuildingpiecesbop:biomesoplenty/white_sandstone/corner/corner/skysbuildingpiecesbop/sandstone_horizontal_step_00_0",
+    "owner": "skysbuildingpiecesbop",
+    "ingredients": [
+      {
+        "item": "skysbuildingpiecesbop:sandstone_horizontal_step_00",
+        "data": 0
+      }
+    ]
+  },
+  {
+    "recipe": "skysbuildingpiecesbop:biomesoplenty/white_sandstone/horizontal_step/step/biomesoplenty/white_sandstone_slab_0",
+    "owner": "skysbuildingpiecesbop",
+    "ingredients": [
+      {
+        "item": "biomesoplenty:white_sandstone_slab",
+        "data": 0
+      }
+    ]
+  },
+  {
+    "recipe": "skysbuildingpiecesbop:biomesoplenty/white_sandstone/recombine_corner",
+    "owner": "skysbuildingpiecesbop",
+    "ingredients": [
+      {
+        "item": "skysbuildingpiecesbop:sandstone_corner_00",
+        "data": 0
+      },
+      {
+        "item": "skysbuildingpiecesbop:sandstone_corner_00",
+        "data": 1
+      },
+      {
+        "item": "skysbuildingpiecesbop:sandstone_corner_00",
+        "data": 2
+      },
+      {
+        "item": "skysbuildingpiecesbop:sandstone_corner_00",
+        "data": 3
+      },
+      {
+        "item": "skysbuildingpiecesbop:sandstone_corner_00",
+        "data": 4
+      },
+      {
+        "item": "skysbuildingpiecesbop:sandstone_corner_00",
+        "data": 5
+      },
+      {
+        "item": "skysbuildingpiecesbop:sandstone_corner_00",
+        "data": 6
+      },
+      {
+        "item": "skysbuildingpiecesbop:sandstone_corner_00",
+        "data": 7
+      }
+    ]
+  },
+  {
+    "recipe": "skysbuildingpiecesbop:biomesoplenty/white_sandstone/recombine_horizontal_step",
+    "owner": "skysbuildingpiecesbop",
+    "ingredients": [
+      {
+        "item": "skysbuildingpiecesbop:sandstone_horizontal_step_00",
+        "data": 0
+      },
+      {
+        "item": "skysbuildingpiecesbop:sandstone_horizontal_step_00",
+        "data": 1
+      },
+      {
+        "item": "skysbuildingpiecesbop:sandstone_horizontal_step_00",
+        "data": 2
+      },
+      {
+        "item": "skysbuildingpiecesbop:sandstone_horizontal_step_00",
+        "data": 3
+      },
+      {
+        "item": "skysbuildingpiecesbop:sandstone_horizontal_step_00",
+        "data": 4
+      },
+      {
+        "item": "skysbuildingpiecesbop:sandstone_horizontal_step_00",
+        "data": 5
+      },
+      {
+        "item": "skysbuildingpiecesbop:sandstone_horizontal_step_00",
+        "data": 6
+      },
+      {
+        "item": "skysbuildingpiecesbop:sandstone_horizontal_step_00",
+        "data": 7
+      }
+    ]
+  },
+  {
     "recipe": "skysbuildingpiecesbop:flower_basket",
     "owner": "skysbuildingpiecesbop",
     "ingredients": [
