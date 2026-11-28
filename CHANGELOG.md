@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.8.2603002
+
+- Add origin grass pieces and steps and corners for white, orange and black sandstone.
+
 ## 0.2.7.2603002
 
 - Match the updated core fuel values and recipe-book entries.

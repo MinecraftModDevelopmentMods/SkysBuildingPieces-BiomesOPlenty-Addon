@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "skys/result/biomesoplenty/orange_sandstone",
+  "pattern": [
+    "XX"
+  ],
+  "key": {
+    "X": "biomesoplenty:orange_sandstone_slab"
+  },
+  "result": {
+    "id": "biomesoplenty:orange_sandstone",
+    "count": 1
+  },
+  "category": "building",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "biomesoplenty:orange_sandstone"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "biomesoplenty:orange_sandstone_slab"
+    }
+  ]
+}
