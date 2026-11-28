@@ -724,5 +724,14 @@
     "materials": [
       "biomesoplenty:white_sandstone"
     ]
+  },
+  {
+    "id": "white_sandstone_slab_00",
+    "group": "rock",
+    "shape": "slab",
+    "states": 2,
+    "materials": [
+      "biomesoplenty:white_sandstone"
+    ]
   }
 ]

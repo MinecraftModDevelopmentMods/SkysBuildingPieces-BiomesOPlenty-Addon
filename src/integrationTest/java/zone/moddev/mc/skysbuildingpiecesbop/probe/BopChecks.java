@@ -24,7 +24,7 @@ public final class BopChecks {
         RetiredItemChecks.run(world);
         RetiredDecorationChecks.run(world);
         retiredFullRocks();
-        require(Catalogue.INSTANCE.modules.get("biomesoplenty").palettes.size() == 68, "BOP ID budget");
+        require(Catalogue.INSTANCE.modules.get("biomesoplenty").palettes.size() == 69, "BOP ID budget");
 
         String[] oldRocks = { "crag_rock", "limestone", "limestone_polished", "shale", "shale_polished", "siltstone",
                 "siltstone_polished" };

@@ -878,7 +878,6 @@
     "group": "rock",
     "blocks": {
       "full": "biomesoplenty:white_sandstone",
-      "slab": "biomesoplenty:white_sandstone_slab",
       "stairs": "biomesoplenty:white_sandstone_stairs"
     },
     "nativeProperties": true,

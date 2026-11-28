@@ -24,13 +24,13 @@ class BopCatalogueTest {
         Catalogue.Module catalogueModule = module();
 
         assertEquals(34, catalogueModule.materials.size());
-        assertEquals(68, catalogueModule.palettes.size());
+        assertEquals(69, catalogueModule.palettes.size());
 
         Catalogue core = new Catalogue();
 
         int pathPalettes = core.materials.containsKey("minecraft:grass_path") ? 2 : 0;
         assertEquals(241 + pathPalettes, core.palettes.size());
-        assertEquals(311 + pathPalettes, core.palettes.size() + 2 + catalogueModule.palettes.size());
+        assertEquals(312 + pathPalettes, core.palettes.size() + 2 + catalogueModule.palettes.size());
         if (pathPalettes != 0) {
             assertEquals("path_step_00", core.palettes.get(235).id);
             assertEquals("path_corner_00", core.palettes.get(236).id);

@@ -2,7 +2,7 @@
 
 ## 0.2.7.112021
 
-- Add steps and corners that match BoP white sandstone.
+- Add slabs, steps and corners that match BoP white sandstone.
 
 ## 0.2.6.112021
 

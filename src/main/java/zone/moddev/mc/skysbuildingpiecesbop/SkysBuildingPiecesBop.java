@@ -32,7 +32,7 @@ public final class SkysBuildingPiecesBop {
         Catalogue.Module module = BuildingPiecesApi.registerCatalogue("biomesoplenty", ID, 80,
                 SkysBuildingPiecesBop.class);
 
-        if (module.materials.size() != 34 || module.palettes.size() != 68) {
+        if (module.materials.size() != 34 || module.palettes.size() != 69) {
             throw new IllegalStateException("BOP catalogue contract changed");
         }
 

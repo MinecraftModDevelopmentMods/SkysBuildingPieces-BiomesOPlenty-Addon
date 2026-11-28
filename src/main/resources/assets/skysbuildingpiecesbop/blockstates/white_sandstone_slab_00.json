@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "meta=0": {
+      "model": "skysbuildingpiecesbop:white_sandstone_slab_0"
+    },
+    "meta=1": {
+      "model": "skysbuildingpiecesbop:white_sandstone_slab_1"
+    },
+    "meta=2": {
+      "model": "skysbuildingpiecesbop:white_sandstone_slab_0"
+    },
+    "meta=3": {
+      "model": "skysbuildingpiecesbop:white_sandstone_slab_1"
+    },
+    "meta=4": {
+      "model": "skysbuildingpiecesbop:white_sandstone_slab_0"
+    },
+    "meta=5": {
+      "model": "skysbuildingpiecesbop:white_sandstone_slab_1"
+    },
+    "meta=6": {
+      "model": "skysbuildingpiecesbop:white_sandstone_slab_0"
+    },
+    "meta=7": {
+      "model": "skysbuildingpiecesbop:white_sandstone_slab_1"
+    },
+    "meta=8": {
+      "model": "skysbuildingpiecesbop:white_sandstone_slab_0"
+    },
+    "meta=9": {
+      "model": "skysbuildingpiecesbop:white_sandstone_slab_1"
+    },
+    "meta=10": {
+      "model": "skysbuildingpiecesbop:white_sandstone_slab_0"
+    },
+    "meta=11": {
+      "model": "skysbuildingpiecesbop:white_sandstone_slab_1"
+    },
+    "meta=12": {
+      "model": "skysbuildingpiecesbop:white_sandstone_slab_0"
+    },
+    "meta=13": {
+      "model": "skysbuildingpiecesbop:white_sandstone_slab_1"
+    },
+    "meta=14": {
+      "model": "skysbuildingpiecesbop:white_sandstone_slab_0"
+    },
+    "meta=15": {
+      "model": "skysbuildingpiecesbop:white_sandstone_slab_1"
+    }
+  }
+}
