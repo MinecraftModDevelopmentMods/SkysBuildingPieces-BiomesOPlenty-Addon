@@ -32,7 +32,7 @@ class RecipeAdvancementContractTest {
             count++;
         }
 
-        assertEquals(227, count);
+        assertEquals(249, count);
     }
 
     private void check(JsonObject advancement) {
