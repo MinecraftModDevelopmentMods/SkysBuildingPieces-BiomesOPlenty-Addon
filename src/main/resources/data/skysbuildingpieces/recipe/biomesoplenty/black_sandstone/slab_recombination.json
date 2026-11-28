@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "skys/result/biomesoplenty/black_sandstone",
+  "pattern": [
+    "XX"
+  ],
+  "key": {
+    "X": "biomesoplenty:black_sandstone_slab"
+  },
+  "result": {
+    "id": "biomesoplenty:black_sandstone",
+    "count": 1
+  },
+  "category": "building",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "biomesoplenty:black_sandstone"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "biomesoplenty:black_sandstone_slab"
+    }
+  ]
+}
