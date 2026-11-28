@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "skys/result/skysbuildingpiecesbop/origin_grass_block_corner",
+  "pattern": [
+    "XX"
+  ],
+  "key": {
+    "X": {
+      "item": "skysbuildingpiecesbop:origin_grass_block_horizontal_step"
+    }
+  },
+  "result": {
+    "count": 4,
+    "item": "skysbuildingpiecesbop:origin_grass_block_corner"
+  },
+  "category": "building",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "skysbuildingpiecesbop:origin_grass_block_corner"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "skysbuildingpiecesbop:origin_grass_block_horizontal_step"
+    }
+  ]
+}
