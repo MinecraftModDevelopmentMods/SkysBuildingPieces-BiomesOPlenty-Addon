@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.8.120012
+
+- Add origin grass pieces and steps and corners for white, orange and black sandstone.
+
 ## 0.2.7.120012
 
 - Keep crafting results distinct and use the updated Building Pieces fuel rules.
