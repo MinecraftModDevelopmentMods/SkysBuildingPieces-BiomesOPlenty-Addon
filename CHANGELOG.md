@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.8.120011
+
+- Add origin grass pieces and steps and corners for white, orange and black sandstone.
+
 ## 0.2.7.120011
 
 - Keep different building pieces on separate recipe-book buttons and remove repeated rebuilding recipes.
