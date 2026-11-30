@@ -6696,7 +6696,7 @@
     ]
   },
   {
-    "recipe": "skysbuildingpiecesbop:biomesoplenty/white_sandstone/corner/corner/skysbuildingpiecesbop/sandstone_horizontal_step_00_0",
+    "recipe": "skysbuildingpieces:biomesoplenty/white_sandstone/corner/corner/skysbuildingpiecesbop/sandstone_horizontal_step_00_0",
     "owner": "skysbuildingpiecesbop",
     "ingredients": [
       {
@@ -6706,7 +6706,7 @@
     ]
   },
   {
-    "recipe": "skysbuildingpiecesbop:biomesoplenty/white_sandstone/horizontal_step/step/skysbuildingpiecesbop/white_sandstone_slab_00_0",
+    "recipe": "skysbuildingpieces:biomesoplenty/white_sandstone/horizontal_step/step/skysbuildingpiecesbop/white_sandstone_slab_00_0",
     "owner": "skysbuildingpiecesbop",
     "ingredients": [
       {
@@ -6716,7 +6716,7 @@
     ]
   },
   {
-    "recipe": "skysbuildingpiecesbop:biomesoplenty/white_sandstone/recombine_corner",
+    "recipe": "skysbuildingpieces:biomesoplenty/white_sandstone/recombine_corner",
     "owner": "skysbuildingpiecesbop",
     "ingredients": [
       {
@@ -6754,7 +6754,7 @@
     ]
   },
   {
-    "recipe": "skysbuildingpiecesbop:biomesoplenty/white_sandstone/recombine_horizontal_step",
+    "recipe": "skysbuildingpieces:biomesoplenty/white_sandstone/recombine_horizontal_step",
     "owner": "skysbuildingpiecesbop",
     "ingredients": [
       {
@@ -6792,7 +6792,7 @@
     ]
   },
   {
-    "recipe": "skysbuildingpiecesbop:biomesoplenty/white_sandstone/slab/slab/biomesoplenty/white_sandstone_0",
+    "recipe": "skysbuildingpieces:biomesoplenty/white_sandstone/slab/step/biomesoplenty/white_sandstone_0",
     "owner": "skysbuildingpiecesbop",
     "ingredients": [
       {
@@ -6802,7 +6802,7 @@
     ]
   },
   {
-    "recipe": "skysbuildingpiecesbop:biomesoplenty/white_sandstone/slab_recombination",
+    "recipe": "skysbuildingpieces:biomesoplenty/white_sandstone/slab_recombination",
     "owner": "skysbuildingpiecesbop",
     "ingredients": [
       {

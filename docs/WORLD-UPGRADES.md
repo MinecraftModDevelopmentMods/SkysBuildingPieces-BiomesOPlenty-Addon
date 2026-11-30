@@ -94,14 +94,9 @@ contents and old MCA villagers still need their separate upgrade paths.
 
 ## Block-ID budget for modpacks
 
-The add-on uses 74 block IDs: 66 piece palettes, one retired-rock palette,
-two replacement decorations and five hidden recovery holders. The holders
-are not creative entries or playable blocks.
+The add-on uses 77 block IDs. It has 69 piece palettes, including the white
+sandstone slab, plus one retired-rock block, two replacement decorations and
+five hidden recovery blocks. The Flower Basket uses an item ID.
 
-Together with the core's 236 IDs, that is 310 additional IDs. Existing native
-BOP blocks are not counted again. New pieces use fixed metadata palettes
-rather than material tile entities; saved material and orientation assignments
-stay unchanged. The Flower Basket adds no block IDs.
-
-Core 0.3.7 adds two path-piece IDs, making that combination 312 IDs instead.
-The add-on's own catalogue remains at 74 IDs.
+Pieces use fixed metadata palettes and keep their saved material and
+orientation assignments. Biomes O' Plenty keeps its own existing block IDs.

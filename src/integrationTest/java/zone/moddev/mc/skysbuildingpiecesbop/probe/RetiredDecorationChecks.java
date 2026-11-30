@@ -153,7 +153,7 @@ public final class RetiredDecorationChecks {
                 }
             }
 
-            require(registryCount == 74 && registryCount <= 80, "complete add-on registry budget");
+            require(registryCount == 77 && registryCount <= 80, "complete add-on registry budget: " + registryCount);
             System.out.println(
                     "BOP_RETIRED_DECORATIONS_PASS states=18 profiles=8 mixed_ids=true NBT=preserved reload=idempotent block_ids="
                             + registryCount);
