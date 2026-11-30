@@ -23,14 +23,14 @@ class BopCatalogueTest {
     void fixedCatalogueBudgetAndAllMetadata() throws Exception {
         Catalogue.Module catalogueModule = module();
 
-        assertEquals(33, catalogueModule.materials.size());
-        assertEquals(66, catalogueModule.palettes.size());
+        assertEquals(34, catalogueModule.materials.size());
+        assertEquals(69, catalogueModule.palettes.size());
 
         Catalogue core = new Catalogue();
 
         int pathPalettes = core.materials.containsKey("minecraft:grass_path") ? 2 : 0;
-        assertEquals(235 + pathPalettes, core.palettes.size());
-        assertEquals(303 + pathPalettes, core.palettes.size() + 2 + catalogueModule.palettes.size());
+        assertEquals(241 + pathPalettes, core.palettes.size());
+        assertEquals(312 + pathPalettes, core.palettes.size() + 2 + catalogueModule.palettes.size());
         if (pathPalettes != 0) {
             assertEquals("path_step_00", core.palettes.get(235).id);
             assertEquals("path_corner_00", core.palettes.get(236).id);

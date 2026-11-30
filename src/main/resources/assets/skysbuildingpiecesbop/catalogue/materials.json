@@ -864,5 +864,24 @@
     "nativeProperties": true,
     "flammability": 0,
     "fireSpread": 0
+  },
+  {
+    "name": "White Sandstone",
+    "id": "biomesoplenty:white_sandstone",
+    "type": "rock",
+    "hardness": 0.8,
+    "textures": {
+      "top": "biomesoplenty:blocks/white_sandstone_top",
+      "side": "biomesoplenty:blocks/white_sandstone_normal",
+      "bottom": "biomesoplenty:blocks/white_sandstone_bottom"
+    },
+    "group": "rock",
+    "blocks": {
+      "full": "biomesoplenty:white_sandstone",
+      "stairs": "biomesoplenty:white_sandstone_stairs"
+    },
+    "nativeProperties": true,
+    "flammability": 0,
+    "fireSpread": 0
   }
 ]
