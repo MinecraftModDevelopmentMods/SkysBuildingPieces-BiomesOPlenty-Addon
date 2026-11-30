@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.8.121012
+
+- Add origin grass pieces and steps and corners for white, orange and black sandstone.
+
 ## 0.2.7.121012
 
 - Leave other mods' `.dat` files alone during the saved-basket safety check.

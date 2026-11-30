@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "skys/result/skysbuildingpiecesbop/origin_grass_block_slab",
+  "pattern": [
+    "X",
+    "X"
+  ],
+  "key": {
+    "X": {
+      "item": "skysbuildingpiecesbop:origin_grass_block_horizontal_step"
+    }
+  },
+  "result": {
+    "id": "skysbuildingpiecesbop:origin_grass_block_slab",
+    "count": 1
+  },
+  "category": "building",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "skysbuildingpiecesbop:origin_grass_block_horizontal_step"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "skysbuildingpiecesbop:origin_grass_block_slab"
+    }
+  ]
+}
