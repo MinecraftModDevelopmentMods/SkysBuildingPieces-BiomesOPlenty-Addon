@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "skys/result/skysbuildingpiecesbop/orange_sandstone_horizontal_step",
+  "pattern": [
+    "X",
+    "X"
+  ],
+  "key": {
+    "X": {
+      "item": "skysbuildingpiecesbop:orange_sandstone_corner"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "skysbuildingpiecesbop:orange_sandstone_horizontal_step"
+  },
+  "category": "building",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "skysbuildingpiecesbop:orange_sandstone_corner"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "skysbuildingpiecesbop:orange_sandstone_horizontal_step"
+    }
+  ]
+}
