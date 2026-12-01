@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.8.2602001
+
+- Add origin grass pieces and steps and corners for white, orange and black sandstone.
+
 ## 0.2.7.2602001
 
 - Wooden pieces use the matching full block's fuel value; hellbark remains non-fuel.
