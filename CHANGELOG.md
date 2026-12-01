@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.8.2601021
+
+- Add origin grass pieces and steps and corners for white, orange and black sandstone.
+
 ## 0.2.7.2601021
 
 Updates BOP crafting and fuel behaviour, with tighter recovery of older saved items.
