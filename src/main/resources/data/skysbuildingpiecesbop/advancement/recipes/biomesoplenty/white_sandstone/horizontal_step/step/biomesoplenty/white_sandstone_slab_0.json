@@ -1,0 +1,43 @@
+{
+  "criteria": {
+    "has_ingredient": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "biomesoplenty:white_sandstone_slab"
+            ]
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipes": "skysbuildingpieces:biomesoplenty/white_sandstone/horizontal_step/step/biomesoplenty/white_sandstone_slab_0"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_ingredient",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "skysbuildingpieces:biomesoplenty/white_sandstone/horizontal_step/step/biomesoplenty/white_sandstone_slab_0"
+    ]
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "biomesoplenty:white_sandstone_slab"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "skysbuildingpiecesbop:white_sandstone_horizontal_step"
+    }
+  ]
+}
