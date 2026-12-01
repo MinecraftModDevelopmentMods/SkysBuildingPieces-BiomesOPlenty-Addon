@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.8.2602002
+
+- Add origin grass pieces and steps and corners for white, orange and black sandstone.
+
 ## 0.2.7.2602002
 
 - Keep the intended one-block replacement for root items from old BOP inventories.

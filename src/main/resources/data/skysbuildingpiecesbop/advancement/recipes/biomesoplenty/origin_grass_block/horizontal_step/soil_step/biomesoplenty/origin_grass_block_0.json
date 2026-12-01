@@ -1,0 +1,43 @@
+{
+  "criteria": {
+    "has_ingredient": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "biomesoplenty:origin_grass_block"
+            ]
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "skysbuildingpieces:biomesoplenty/origin_grass_block/horizontal_step/soil_step/biomesoplenty/origin_grass_block_0"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_ingredient",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "skysbuildingpieces:biomesoplenty/origin_grass_block/horizontal_step/soil_step/biomesoplenty/origin_grass_block_0"
+    ]
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "biomesoplenty:origin_grass_block"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "skysbuildingpiecesbop:origin_grass_block_horizontal_step"
+    }
+  ]
+}
